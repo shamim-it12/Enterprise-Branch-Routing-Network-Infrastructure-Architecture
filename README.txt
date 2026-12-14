@@ -1,0 +1,1 @@
+Add your actual, sanitized MikroTik RouterOS configuration export here. Do not upload passwords, keys, certificates, or private network credentials.\n
